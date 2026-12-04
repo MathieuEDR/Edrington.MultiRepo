@@ -1,1 +1,483 @@
-<Solution />
+<?xml version="1.0" encoding="utf-8"?>
+<Solution>
+  <Folder Name="/APIGateway/" />
+  <Folder Name="/APIGateway/Edrington.Admin.Api/">
+    <Project Path="APIGateway/Edrington.Admin.Api/Edrington.Admin.Api.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Admin.Api.Tests/">
+    <Project Path="APIGateway/Edrington.Admin.Api.Tests/Edrington.Admin.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Api/">
+    <Project Path="APIGateway/Edrington.Api/Edrington.Api.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Api.Tests/">
+    <Project Path="APIGateway/Edrington.Api.Tests/Edrington.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.BusinessServiceHost.WebApp/">
+    <Project Path="APIGateway/Edrington.BusinessServiceHost.WebApp/Edrington.BusinessServiceHost.WebApp.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Consumer.Api/">
+    <Project Path="APIGateway/Edrington.Consumer.Api/Edrington.Consumer.Api.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Consumer.Api.Tests/">
+    <Project Path="APIGateway/Edrington.Consumer.Api.Tests/Edrington.Consumer.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Consumer.Hooks.Api/">
+    <Project Path="APIGateway/Edrington.Consumer.Hooks.Api/Edrington.Consumer.Hooks.Api.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Consumer.Hooks.Api.Tests/">
+    <Project Path="APIGateway/Edrington.Consumer.Hooks.Api.Tests/Consumer.Hooks.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Contracts.Consumer/">
+    <Project Path="APIGateway/Edrington.Contracts.Consumer/Edrington.Contracts.Consumer.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Contracts.DataRetention/">
+    <Project Path="APIGateway/Edrington.Contracts.DataRetention/Edrington.Contracts.DataRetention.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Contracts.Gateway/">
+    <Project Path="APIGateway/Edrington.Contracts.Gateway/Edrington.Contracts.Gateway.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Core.Providers/">
+    <Project Path="APIGateway/Edrington.Core.Providers/Edrington.Core.Providers.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Core.Providers.Tests/">
+    <Project Path="APIGateway/Edrington.Core.Providers.Tests/Edrington.Core.Providers.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Core.Tests/">
+    <Project Path="APIGateway/Edrington.Core.Tests/Edrington.Core.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Data/">
+    <Project Path="APIGateway/Edrington.Data/Edrington.Data.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Data.Tests/">
+    <Project Path="APIGateway/Edrington.Data.Tests/Edrington.Data.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.DataRetention.Helpers/">
+    <Project Path="APIGateway/Edrington.DataRetention.Helpers/Edrington.DataRetention.Helpers.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Functions.Scheduled/">
+    <Project Path="APIGateway/Edrington.Functions.Scheduled/Edrington.Functions.Scheduled.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Functions.Scheduled.Tests/">
+    <Project Path="APIGateway/Edrington.Functions.Scheduled.Tests/Edrington.Functions.Scheduled.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Gateway.Configuration/">
+    <Project Path="APIGateway/Edrington.Gateway.Configuration/Edrington.Gateway.Configuration.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Gateway.Shared/">
+    <Project Path="APIGateway/Edrington.Gateway.Shared/Edrington.Gateway.Shared.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Gateway.Tests.Shared/">
+    <Project Path="APIGateway/Edrington.Gateway.Tests.Shared/Edrington.Gateway.Tests.Shared.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Hooks.Api/">
+    <Project Path="APIGateway/Edrington.Hooks.Api/Edrington.Hooks.Api.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.AssetManagerBridge/">
+    <Project Path="APIGateway/Edrington.ProviderService.AssetManagerBridge/Edrington.ProviderService.AssetManagerBridge.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Authentication/">
+    <Project Path="APIGateway/Edrington.ProviderService.Authentication/Edrington.ProviderService.Authentication.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.BallotEntryMaintenance/">
+    <Project Path="APIGateway/Edrington.ProviderService.BallotEntryMaintenance/Edrington.ProviderService.BallotEntryMaintenance.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Bookings/">
+    <Project Path="APIGateway/Edrington.ProviderService.Bookings/Edrington.ProviderService.Bookings.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Consent/">
+    <Project Path="APIGateway/Edrington.ProviderService.Consent/Edrington.ProviderService.Consent.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Crm/">
+    <Project Path="APIGateway/Edrington.ProviderService.Crm/Edrington.ProviderService.Crm.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.CrmBridge/">
+    <Project Path="APIGateway/Edrington.ProviderService.CrmBridge/Edrington.ProviderService.CrmBridge.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Cst/">
+    <Project Path="APIGateway/Edrington.ProviderService.Cst/Edrington.ProviderService.Cst.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.MarketingEmail/">
+    <Project Path="APIGateway/Edrington.ProviderService.MarketingEmail/Edrington.ProviderService.MarketingEmail.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Payment/">
+    <Project Path="APIGateway/Edrington.ProviderService.Payment/Edrington.ProviderService.Payment.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Tests/">
+    <Project Path="APIGateway/Edrington.ProviderService.Tests/Edrington.ProviderService.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Tiering/">
+    <Project Path="APIGateway/Edrington.ProviderService.Tiering/Edrington.ProviderService.Tiering.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.Tiering.Tests/">
+    <Project Path="APIGateway/Edrington.ProviderService.Tiering.Tests/Edrington.ProviderService.Tiering.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderService.TransactionalEmail/">
+    <Project Path="APIGateway/Edrington.ProviderService.TransactionalEmail/Edrington.ProviderService.TransactionalEmail.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.ProviderServiceHost.WebApp/">
+    <Project Path="APIGateway/Edrington.ProviderServiceHost.WebApp/Edrington.ProviderServiceHost.WebApp.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Application/">
+    <Project Path="APIGateway/Edrington.Service.Application/Edrington.Service.Application.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Application.Tests/">
+    <Project Path="APIGateway/Edrington.Service.Application.Tests/Edrington.Service.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Consumer/">
+    <Project Path="APIGateway/Edrington.Service.Consumer/Edrington.Service.Consumer.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.DataRetention/">
+    <Project Path="APIGateway/Edrington.Service.DataRetention/Edrington.Service.DataRetention.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.DataRetention.Tests/">
+    <Project Path="APIGateway/Edrington.Service.DataRetention.Tests/Edrington.Service.DataRetention.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Event/">
+    <Project Path="APIGateway/Edrington.Service.Event/Edrington.Service.Event.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Event.Tests/">
+    <Project Path="APIGateway/Edrington.Service.Event.Tests/Edrington.Service.Event.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Form/">
+    <Project Path="APIGateway/Edrington.Service.Form/Edrington.Service.Form.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Projectors/">
+    <Project Path="APIGateway/Edrington.Service.Projectors/Edrington.Service.Projectors.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Redirect/">
+    <Project Path="APIGateway/Edrington.Service.Redirect/Edrington.Service.Redirect.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Tiering/">
+    <Project Path="APIGateway/Edrington.Service.Tiering/Edrington.Service.Tiering.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Service.Tiering.Tests/">
+    <Project Path="APIGateway/Edrington.Service.Tiering.Tests/Edrington.Service.Tiering.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Services.Consumer.Tests/">
+    <Project Path="APIGateway/Edrington.Services.Consumer.Tests/Edrington.Services.Consumer.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Edrington.Services.Projectors.Tests/">
+    <Project Path="APIGateway/Edrington.Services.Projectors.Tests/Edrington.Services.Projectors.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/TestPlans/" />
+  <Folder Name="/APIGateway/TestPlans/Edrington.PostDeploy.Tests/">
+    <Project Path="APIGateway/TestPlans/Edrington.PostDeploy.Tests/Edrington.PostDeploy.Tests.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/" />
+  <Folder Name="/APIGateway/Utilities/APIUtility/">
+    <Project Path="APIGateway/Utilities/APIUtility/APIUtility.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/AppointeddImport/">
+    <Project Path="APIGateway/Utilities/AppointeddImport/AppointeddImport.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Auth-BulkMigration/">
+    <Project Path="APIGateway/Utilities/Auth-BulkMigration/Auth-BulkMigration.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Auth0Maintenance/">
+    <Project Path="APIGateway/Utilities/Auth0Maintenance/Auth0Maintenance.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/BallotCrmResync/">
+    <Project Path="APIGateway/Utilities/BallotCrmResync/BallotCrmResync.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/ConsumerAddressDelete/">
+    <Project Path="APIGateway/Utilities/ConsumerAddressDelete/ConsumerAddressDelete.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/DamToPimBridge/">
+    <Project Path="APIGateway/Utilities/DamToPimBridge/DamToPimBridge.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Edrington.ConsoleApp.Framework/">
+    <Project Path="APIGateway/Utilities/Edrington.ConsoleApp.Framework/Edrington.ConsoleApp.Framework.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Edrington.ConsumerActivityBulkUpdate/">
+    <Project Path="APIGateway/Utilities/Edrington.ConsumerActivityBulkUpdate/Edrington.ConsumerActivityBulkUpdate.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Edrington.HubSpot.BrandConsolidation.SynchronizeCrmIdentity/">
+    <Project Path="APIGateway/Utilities/Edrington.HubSpot.BrandConsolidation.SynchronizeCrmIdentity/Edrington.HubSpot.BrandConsolidation.SynchronizeCrmIdentity.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Edrington.HubSpot.MaintainDropdownOptions/">
+    <Project Path="APIGateway/Utilities/Edrington.HubSpot.MaintainDropdownOptions/Edrington.HubSpot.MaintainDropdownOptions.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/HubSpot-Cleaner/">
+    <Project Path="APIGateway/Utilities/HubSpot-Cleaner/HubSpot-Cleaner.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/HubSpot-MigrateStoreForEBSunset/">
+    <Project Path="APIGateway/Utilities/HubSpot-MigrateStoreForEBSunset/HubSpot-MigrateStoreForEBSunset.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/HubSpotCustomObjectPropertiesComparer/">
+    <Project Path="APIGateway/Utilities/HubSpotCustomObjectPropertiesComparer/HubSpotCustomObjectPropertiesComparer.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/HubSpotDealChecker/">
+    <Project Path="APIGateway/Utilities/HubSpotDealChecker/HubSpotDealChecker.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/HubSpotMigrateMPLToV2/">
+    <Project Path="APIGateway/Utilities/HubSpotMigrateMPLToV2/HubSpotMigrateMPLToV2.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/HubSpotPrivateAppChecker/">
+    <Project Path="APIGateway/Utilities/HubSpotPrivateAppChecker/HubSpotPrivateAppChecker.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/MosaicHelper/">
+    <Project Path="APIGateway/Utilities/MosaicHelper/MosaicHelper.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/PaymentMethodDelete/">
+    <Project Path="APIGateway/Utilities/PaymentMethodDelete/PaymentMethodDelete.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/Redirect404Checker/" />
+  <Folder Name="/APIGateway/Utilities/Redirect404Checker/RedirectChecker/">
+    <Project Path="APIGateway/Utilities/Redirect404Checker/RedirectChecker/RedirectChecker.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/RedirectImport/">
+    <Project Path="APIGateway/Utilities/RedirectImport/RedirectImport.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/ServiceBusSweeper/">
+    <Project Path="APIGateway/Utilities/ServiceBusSweeper/ServiceBusSweeper.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/ShopMigration/">
+    <Project Path="APIGateway/Utilities/ShopMigration/ShopMigration.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/SyncProductListToHubSpotProperties/">
+    <Project Path="APIGateway/Utilities/SyncProductListToHubSpotProperties/SyncProductListToHubSpotProperties.csproj" />
+  </Folder>
+  <Folder Name="/APIGateway/Utilities/UtilityHelpers/">
+    <Project Path="APIGateway/Utilities/UtilityHelpers/UtilityHelpers.csproj" />
+  </Folder>
+  <Folder Name="/AcademyApi/" />
+  <Folder Name="/AcademyApi/Edrington.Academy.Api/">
+    <Project Path="AcademyApi/Edrington.Academy.Api/Edrington.Academy.Api.csproj" />
+  </Folder>
+  <Folder Name="/AcademyApi/Edrington.Academy.Contracts/">
+    <Project Path="AcademyApi/Edrington.Academy.Contracts/Edrington.Academy.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/AcademyApi/Edrington.Academy.Data/">
+    <Project Path="AcademyApi/Edrington.Academy.Data/Edrington.Academy.Data.csproj" />
+  </Folder>
+  <Folder Name="/AcademyApi/Edrington.Academy.ServiceHost/">
+    <Project Path="AcademyApi/Edrington.Academy.ServiceHost/Edrington.Academy.ServiceHost.csproj" />
+  </Folder>
+  <Folder Name="/AcademyApi/Edrington.Academy.Tests/">
+    <Project Path="AcademyApi/Edrington.Academy.Tests/Edrington.Academy.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Admin/" />
+  <Folder Name="/Admin/Edrington.Admin.Web/">
+    <Project Path="Admin/Edrington.Admin.Web/Edrington.Admin.Web.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/" />
+  <Folder Name="/BallotApi/Edrington.Ballot.AdminApi/">
+    <Project Path="BallotApi/Edrington.Ballot.AdminApi/Edrington.Ballot.AdminApi.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Ballot.Api/">
+    <Project Path="BallotApi/Edrington.Ballot.Api/Edrington.Ballot.Api.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Ballot.Data/">
+    <Project Path="BallotApi/Edrington.Ballot.Data/Edrington.Ballot.Data.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Ballot.Providers/">
+    <Project Path="BallotApi/Edrington.Ballot.Providers/Edrington.Ballot.Providers.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Ballot.Providers.ProjectorService/">
+    <Project Path="BallotApi/Edrington.Ballot.Providers.ProjectorService/Edrington.Ballot.Providers.ProjectorService.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Ballot.ServiceHost/">
+    <Project Path="BallotApi/Edrington.Ballot.ServiceHost/Edrington.Ballot.ServiceHost.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Ballot.Tests/">
+    <Project Path="BallotApi/Edrington.Ballot.Tests/Edrington.Ballot.Tests.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Edrington.Contracts.Ballot/">
+    <Project Path="BallotApi/Edrington.Contracts.Ballot/Edrington.Contracts.Ballot.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Utilities/" />
+  <Folder Name="/BallotApi/Utilities/BallotDeDupeForms/">
+    <Project Path="BallotApi/Utilities/BallotDeDupeForms/BallotDeDupeForms.csproj" />
+  </Folder>
+  <Folder Name="/BallotApi/Utilities/Edrington.Ballot.SetRetailerForBallotEntries/">
+    <Project Path="BallotApi/Utilities/Edrington.Ballot.SetRetailerForBallotEntries/Edrington.Ballot.SetRetailerForBallotEntries.csproj" />
+  </Folder>
+  <Folder Name="/Edrington-Api-StatusApp/" />
+  <Folder Name="/Edrington-Api-StatusApp/Edrington.Api.StatusApp/">
+    <Project Path="Edrington-Api-StatusApp/Edrington.Api.StatusApp/Edrington.Api.StatusApp.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/" />
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Api/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Api/Edrington.FineAndRare.Api.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Api.Test/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Api.Test/Edrington.FineAndRare.Api.Test.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Common/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Common/Edrington.FineAndRare.Common.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Common.Test/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Common.Test/Edrington.FineAndRare.Common.Test.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.DataAccess/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.DataAccess/Edrington.FineAndRare.DataAccess.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.DataAccess.Tests/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.DataAccess.Tests/Edrington.FineAndRare.DataAccess.Tests.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.DataMigration/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.DataMigration/Edrington.FineAndRare.DataMigration.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Logic/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Logic/Edrington.FineAndRare.Logic.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Logic.Test/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Logic.Test/Edrington.FineAndRare.Logic.Test.csproj" />
+  </Folder>
+  <Folder Name="/FineAndRare/Edrington.FineAndRare.Model/">
+    <Project Path="FineAndRare/Edrington.FineAndRare.Model/Edrington.FineAndRare.Model.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/" />
+  <Folder Name="/OnlineCommerce/src/" />
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Api/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Api/OnlineCommerce.Api.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Api.Tests/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Api.Tests/OnlineCommerce.Api.Tests.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Business/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Business/OnlineCommerce.Business.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Business.Tests/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Business.Tests/OnlineCommerce.Business.Tests.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Data/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Data/OnlineCommerce.Data.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Data.Tests/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Data.Tests/OnlineCommerce.Data.Tests.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Models/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Models/OnlineCommerce.Models.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Models.Tests/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Models.Tests/OnlineCommerce.Models.Tests.csproj" />
+  </Folder>
+  <Folder Name="/OnlineCommerce/src/OnlineCommerce.Tests.Shared/">
+    <Project Path="OnlineCommerce/src/OnlineCommerce.Tests.Shared/OnlineCommerce.Tests.Shared.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/" />
+  <Folder Name="/OrderApi/Edrington.Contracts.Orders/">
+    <Project Path="OrderApi/Edrington.Contracts.Orders/Edrington.Contracts.Orders.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.AdminApi/">
+    <Project Path="OrderApi/Edrington.Order.AdminApi/Edrington.Order.AdminApi.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.Api/">
+    <Project Path="OrderApi/Edrington.Order.Api/Edrington.Order.Api.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.Data/">
+    <Project Path="OrderApi/Edrington.Order.Data/Edrington.Order.Data.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.Functions/">
+    <Project Path="OrderApi/Edrington.Order.Functions/Edrington.Order.Functions.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.Hooks.Api/">
+    <Project Path="OrderApi/Edrington.Order.Hooks.Api/Edrington.Order.Hooks.Api.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.Providers/">
+    <Project Path="OrderApi/Edrington.Order.Providers/Edrington.Order.Providers.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.ServiceHost/">
+    <Project Path="OrderApi/Edrington.Order.ServiceHost/Edrington.Order.ServiceHost.csproj" />
+  </Folder>
+  <Folder Name="/OrderApi/Edrington.Order.Tests/">
+    <Project Path="OrderApi/Edrington.Order.Tests/Edrington.Order.Tests.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/" />
+  <Folder Name="/PaymentApi/Edrington.Contracts.Payment/">
+    <Project Path="PaymentApi/Edrington.Contracts.Payment/Edrington.Contracts.Payment.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.Admin.Api/">
+    <Project Path="PaymentApi/Edrington.Payment.Admin.Api/Edrington.Payment.Admin.Api.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.Api/">
+    <Project Path="PaymentApi/Edrington.Payment.Api/Edrington.Payment.Api.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.Configuration/">
+    <Project Path="PaymentApi/Edrington.Payment.Configuration/Edrington.Payment.Configuration.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.Data/">
+    <Project Path="PaymentApi/Edrington.Payment.Data/Edrington.Payment.Data.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.Hooks.Api/">
+    <Project Path="PaymentApi/Edrington.Payment.Hooks.Api/Edrington.Payment.Hooks.Api.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.Providers/">
+    <Project Path="PaymentApi/Edrington.Payment.Providers/Edrington.Payment.Providers.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.ServiceHost/">
+    <Project Path="PaymentApi/Edrington.Payment.ServiceHost/Edrington.Payment.ServiceHost.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.UnitTests/">
+    <Project Path="PaymentApi/Edrington.Payment.UnitTests/Edrington.Payment.UnitTests.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/Edrington.Payment.UnitTests.Helpers/">
+    <Project Path="PaymentApi/Edrington.Payment.UnitTests.Helpers/Edrington.Payment.UnitTests.Helpers.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/PaymentMethodCleanup/">
+    <Project Path="PaymentApi/PaymentMethodCleanup/PaymentMethodCleanup.csproj" />
+  </Folder>
+  <Folder Name="/PaymentApi/PaymentMethodMigrator/">
+    <Project Path="PaymentApi/PaymentMethodMigrator/PaymentMethodMigrator.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/" />
+  <Folder Name="/ProductApi/Edrington.Contracts.Ecommerce/">
+    <Project Path="ProductApi/Edrington.Contracts.Ecommerce/Edrington.Contracts.Ecommerce.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Admin.Api/">
+    <Project Path="ProductApi/Edrington.Product.Admin.Api/Edrington.Product.Admin.Api.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Api/">
+    <Project Path="ProductApi/Edrington.Product.Api/Edrington.Product.Api.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Data/">
+    <Project Path="ProductApi/Edrington.Product.Data/Edrington.Product.Data.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Functions/">
+    <Project Path="ProductApi/Edrington.Product.Functions/Edrington.Product.Functions.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Hooks.Api/">
+    <Project Path="ProductApi/Edrington.Product.Hooks.Api/Edrington.Product.Hooks.Api.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Providers/">
+    <Project Path="ProductApi/Edrington.Product.Providers/Edrington.Product.Providers.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.ServiceHost/">
+    <Project Path="ProductApi/Edrington.Product.ServiceHost/Edrington.Product.ServiceHost.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Shared/">
+    <Project Path="ProductApi/Edrington.Product.Shared/Edrington.Product.Shared.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Edrington.Product.Tests/">
+    <Project Path="ProductApi/Edrington.Product.Tests/Edrington.Product.Tests.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Utilities/" />
+  <Folder Name="/ProductApi/Utilities/GraphQlGenerator/">
+    <Project Path="ProductApi/Utilities/GraphQlGenerator/GraphQlGenerator.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Utilities/ShopifyHookHelper/">
+    <Project Path="ProductApi/Utilities/ShopifyHookHelper/ShopifyHookHelper.csproj" />
+  </Folder>
+  <Folder Name="/ProductApi/Utilities/ShopifySync/" />
+  <Folder Name="/ProductApi/Utilities/ShopifySync/ShopifySync/">
+    <Project Path="ProductApi/Utilities/ShopifySync/ShopifySync/ShopifySync.csproj" />
+  </Folder>
+  <Folder Name="/ProductEngagementApi/" />
+  <Folder Name="/ProductEngagementApi/Edrington.Contracts.ProductEngagement/">
+    <Project Path="ProductEngagementApi/Edrington.Contracts.ProductEngagement/Edrington.Contracts.ProductEngagement.csproj" />
+  </Folder>
+  <Folder Name="/ProductEngagementApi/Edrington.ProductEngagement.Api/">
+    <Project Path="ProductEngagementApi/Edrington.ProductEngagement.Api/Edrington.ProductEngagement.Api.csproj" />
+  </Folder>
+  <Folder Name="/ProductEngagementApi/Edrington.ProductEngagement.Data/">
+    <Project Path="ProductEngagementApi/Edrington.ProductEngagement.Data/Edrington.ProductEngagement.Data.csproj" />
+  </Folder>
+  <Folder Name="/ProductEngagementApi/Edrington.ProductEngagement.ServiceHost/">
+    <Project Path="ProductEngagementApi/Edrington.ProductEngagement.ServiceHost/Edrington.ProductEngagement.ServiceHost.csproj" />
+  </Folder>
+  <Folder Name="/ProductEngagementApi/Edrington.ProductEngagement.Tests/">
+    <Project Path="ProductEngagementApi/Edrington.ProductEngagement.Tests/Edrington.ProductEngagement.Tests.csproj" />
+  </Folder>
+</Solution>
